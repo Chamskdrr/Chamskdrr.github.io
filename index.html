@@ -2,27 +2,209 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Chamsdine Koudri, étudiant Pre-MSc à Epitech Nancy.">
-  <title>Chamsdine Koudri - Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chamsdine Koudri · Alternance en informatique</title>
+  <meta name="description" content="Portfolio de Chamsdine Koudri, étudiant à Epitech Nancy, en recherche d'alternance en informatique dès début 2027.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%235e6ad2'/><text x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>CK</text></svg>">
+  <meta name="theme-color" content="#010102">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <!-- Chaque texte existe en français (lang="fr") et en anglais (lang="en") : le CSS cache la langue non choisie. -->
+  <a class="skip" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
 
-  <!-- ===== ÉCRAN TITRE : le bouton "Jouer" mène à l'écran de sélection ===== -->
-  <main class="accueil">
-    <img src="assets/img/esprit.png" alt="Mon personnage Féca" class="accueil-image">
-    <h1>Chamsdine Koudri</h1>
-    <p class="accroche">Je transforme le café en code (et parfois en bugs, mais je les corrige).</p>
-    <p class="classe"><span>Féca</span> · Niv. 23 · Metz</p>
-    <p>Étudiant Pre-MSc à Epitech Nancy</p>
-    <p class="statut">Recherche un stage ou une alternance · janvier 2027</p>
-    <a href="menu.html" class="bouton bouton-jouer">Jouer</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#main">Chamsdine Koudri</a>
+      <nav>
+        <a href="#projects"><span lang="fr">Projets</span><span lang="en">Projects</span></a>
+        <a href="#skills"><span lang="fr">Compétences</span><span lang="en">Skills</span></a>
+        <a href="#background"><span lang="fr">Parcours</span><span lang="en">Background</span></a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="switch" role="group" aria-label="Langue / Language">
+        <button type="button" data-lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div>
+        <h1>
+          <span lang="fr">Je cherche une alternance en informatique.</span>
+          <span lang="en">I'm looking for a work&#8209;study position in IT.</span>
+        </h1>
+        <p class="lead" lang="fr">Je suis étudiant en pré-MSc à Epitech Nancy. Avant de coder, j'ai passé deux ans à diagnostiquer des pannes et à les expliquer aux clients. Aujourd'hui, je construis des applications web, des jeux et des outils, de la base de données à l'interface.</p>
+        <p class="lead" lang="en">I'm a pre-MSc student at Epitech Nancy. Before coding, I spent two years diagnosing faulty devices and explaining the fix to customers. Today I build web applications, games and tools, from the database to the interface.</p>
+        <p class="actions">
+          <a class="btn" lang="fr" href="cv/CV_Chamsdine_Koudri_FR.pdf" download>Télécharger mon CV (PDF)</a>
+          <a class="btn" lang="en" href="cv/CV_Chamsdine_Koudri_EN.pdf" download>Download my résumé (PDF)</a>
+          <a class="btn light" href="#contact"><span lang="fr">Me contacter</span><span lang="en">Get in touch</span></a>
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt><span lang="fr">Disponible</span><span lang="en">Available</span></dt><dd><span lang="fr">Début 2027</span><span lang="en">Early 2027</span></dd></div>
+        <div><dt><span lang="fr">Rythme</span><span lang="en">Schedule</span></dt><dd><span lang="fr">4 semaines en entreprise, 2 semaines à l'école</span><span lang="en">4 weeks at work, 2 weeks at school</span></dd></div>
+        <div><dt><span lang="fr">Zone</span><span lang="en">Area</span></dt><dd><span lang="fr">Metz, Nancy, Luxembourg ou télétravail</span><span lang="en">Metz, Nancy, Luxembourg or remote</span></dd></div>
+        <div><dt><span lang="fr">Mobilité</span><span lang="en">Mobility</span></dt><dd><span lang="fr">Permis B, plus de 50 km</span><span lang="en">Driving licence, over 50 km</span></dd></div>
+        <div><dt><span lang="fr">Langues</span><span lang="en">Languages</span></dt><dd><span lang="fr">Français, anglais B1/B2</span><span lang="en">French (native), English B1/B2</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2><span lang="fr">Projets</span><span lang="en">Projects</span></h2>
+
+      <article class="project">
+        <img src="img/jobboard.webp" width="1200" height="750" alt="Job Board : la liste des offres d'emploi" data-alt-en="Job Board: the list of job offers">
+        <div>
+          <h3>Job Board</h3>
+          <p class="meta"><span lang="fr">Projet d'équipe Epitech, 3 personnes, 2026</span><span lang="en">Epitech team project, 3 people, 2026</span></p>
+          <p lang="fr">Un site d'offres d'emploi où l'on consulte, postule et administre les données. J'étais responsable de l'API et de la base de données.</p>
+          <p lang="en">A job board where visitors browse and apply, and admins manage the data. I was in charge of the API and the database.</p>
+          <ul lang="fr">
+            <li>Conception d'une base SQL de 5 tables, avec ses règles de suppression</li>
+            <li>API REST en PHP sans framework : lecture paginée, création, modification, suppression</li>
+            <li>Documentation de l'API et du schéma pour le reste de l'équipe</li>
+          </ul>
+          <ul lang="en">
+            <li>Designed a 5-table SQL database, including its deletion rules</li>
+            <li>REST API in plain PHP: paginated reads, create, update, delete</li>
+            <li>Documented the API and the schema for the rest of the team</li>
+          </ul>
+          <p class="tags"><span>PHP</span><span>SQL (SQLite)</span><span>REST</span><span>Git</span></p>
+          <a href="https://github.com/alexis54230nancy-boop/jobboard"><span lang="fr">Voir le code du Job Board</span><span lang="en">See the Job Board code</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="img/dma.webp" width="1200" height="675" loading="lazy" alt="Dead Man's Arena : le menu principal du jeu" data-alt-en="Dead Man's Arena: the main menu of the game">
+        <div>
+          <h3>Dead Man's Arena</h3>
+          <p class="meta"><span lang="fr">Projet d'équipe Epitech, 2026</span><span lang="en">Epitech team project, 2026</span></p>
+          <p lang="fr">Un jeu de rôle 2D en Java : le joueur naît avec des dons tirés au hasard, puis se bat pour survivre dans l'arène.</p>
+          <p lang="en">A 2D role-playing game in Java: players are born with random gifts, then fight to survive in the arena.</p>
+          <ul lang="fr">
+            <li>Règles du jeu en orienté objet : races, statistiques, spécialisations</li>
+            <li>Création du personnage, salles à explorer et cinématiques</li>
+            <li>Plus de 300 tests JUnit dans le projet, lancés à chaque envoi par GitHub Actions</li>
+          </ul>
+          <ul lang="en">
+            <li>Object-oriented game rules: races, statistics, specialisations</li>
+            <li>Character creation, rooms to explore and cutscenes</li>
+            <li>More than 300 JUnit tests in the project, run on every push by GitHub Actions</li>
+          </ul>
+          <p class="tags"><span>Java</span><span>libGDX</span><span>Gradle</span><span>JUnit</span></p>
+          <a href="https://github.com/Chamskdrr/dead-mans-arena"><span lang="fr">Voir le code de Dead Man's Arena</span><span lang="en">See the Dead Man's Arena code</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="diagram">
+          <span><b>Vote</b>Python</span>
+          <span><b>Redis</b><i lang="fr">file d'attente</i><i lang="en">queue</i></span>
+          <span><b>Worker</b>Java</span>
+          <span><b>PostgreSQL</b><i lang="fr">base de données</i><i lang="en">database</i></span>
+          <span><b><i lang="fr">Résultats</i><i lang="en">Results</i></b>Node.js</span>
+        </div>
+        <div>
+          <h3>Popeye</h3>
+          <p class="meta"><span lang="fr">Projet DevOps Epitech, 2026</span><span lang="en">Epitech DevOps project, 2026</span></p>
+          <p lang="fr">Une application de vote fournie par l'école, en trois langages. Mon travail : la mettre en conteneurs, pour que tout démarre ensemble avec Docker Compose.</p>
+          <p lang="en">A voting application provided by the school, written in three languages. My job: containerise it so that everything starts together with Docker Compose.</p>
+          <ul lang="fr">
+            <li>Un Dockerfile par service, en plusieurs étapes pour la partie Java</li>
+            <li>5 services reliés, avec des données conservées après un arrêt</li>
+          </ul>
+          <ul lang="en">
+            <li>One Dockerfile per service, multi-stage for the Java part</li>
+            <li>5 connected services, with data kept after a shutdown</li>
+          </ul>
+          <p class="tags"><span>Docker</span><span>Docker Compose</span><span>Redis</span><span>PostgreSQL</span></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="img/lampyre.webp" width="1280" height="720" loading="lazy" alt="Lampyre : une partie en cours, le joueur entouré de créatures" data-alt-en="Lampyre: a game in progress, the player surrounded by creatures">
+        <div>
+          <h3>Lampyre</h3>
+          <p class="meta"><span lang="fr">Projet personnel, 2026</span><span lang="en">Personal project, 2026</span></p>
+          <p lang="fr">Un jeu de survie dans le navigateur : tenir dix minutes dans un marais, puis vaincre le boss. Les images et les sons sont entièrement générés par le code.</p>
+          <p lang="en">A survival game in the browser: last ten minutes in a swamp, then beat the boss. All images and sounds are generated by code.</p>
+          <p class="tags"><span>JavaScript</span><span>Phaser 3</span><span>Web Audio</span></p>
+          <a href="https://github.com/Chamskdrr/Lampyre"><span lang="fr">Voir le code de Lampyre</span><span lang="en">See the Lampyre code</span></a>
+        </div>
+      </article>
+
+      <div class="more">
+        <article>
+          <h3>Alfred</h3>
+          <p class="meta">Python, Ollama</p>
+          <p lang="fr">Projet personnel : un assistant pour Windows, avec une IA qui tourne sur le PC. Il ouvre des applications, gère des rappels et donne la météo.</p>
+          <p lang="en">Personal project: a Windows assistant whose AI runs on the PC itself. It opens applications, handles reminders and gives the weather.</p>
+        </article>
+        <article>
+          <h3>Chocolatine</h3>
+          <p class="meta">GitHub Actions, C, TypeScript</p>
+          <p lang="fr">Projet Epitech : corriger une calculatrice en C et en React, puis automatiser la compilation, les tests et le contrôle du code à chaque envoi.</p>
+          <p lang="en">Epitech project: fix a calculator written in C and React, then automate the build, tests and code checks on every push.</p>
+        </article>
+        <article>
+          <h3>NoWasteFridge</h3>
+          <p class="meta"><span lang="fr">Gestion de projet</span><span lang="en">Project management</span></p>
+          <p lang="fr">Projet Epitech : préparer le lancement d'un frigo connecté contre le gaspillage, avec planning, budget et registre des risques.</p>
+          <p lang="en">Epitech project: prepare the launch of a smart fridge that cuts food waste, with a schedule, a budget and a risk register.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2><span lang="fr">Compétences</span><span lang="en">Skills</span></h2>
+      <dl class="rows">
+        <div><dt><span lang="fr">Langages</span><span lang="en">Languages</span></dt><dd>JavaScript, PHP, Python, Java, SQL, HTML, CSS</dd></div>
+        <div><dt>Web</dt><dd><span lang="fr">API REST, conception de bases de données, interfaces sans framework</span><span lang="en">REST APIs, database design, interfaces without a framework</span></dd></div>
+        <div><dt><span lang="fr">Outils</span><span lang="en">Tools</span></dt><dd>Git, GitHub Actions, Docker, VS Code</dd></div>
+        <div><dt><span lang="fr">IA</span><span lang="en">AI</span></dt><dd><span lang="fr">J'utilise des assistants IA au quotidien pour explorer, coder et tester. Je relis et vérifie ce qu'ils produisent.</span><span lang="en">I use AI assistants every day to explore, code and test. I review and check what they produce.</span></dd></div>
+        <div><dt><span lang="fr">J'apprends</span><span lang="en">Learning</span></dt><dd><span lang="fr">Cybersécurité (Hack The Box), notions de Machine Learning</span><span lang="en">Cybersecurity (Hack The Box), Machine Learning basics</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="background" class="wrap">
+      <h2><span lang="fr">Parcours</span><span lang="en">Background</span></h2>
+      <div class="cols">
+        <div>
+          <h3><span lang="fr">Expériences</span><span lang="en">Experience</span></h3>
+          <dl class="rows">
+            <div><dt>2023 · 2025</dt><dd><strong><span lang="fr">Technicien et conseiller de vente, Save</span><span lang="en">Technician and sales advisor, Save</span></strong><span lang="fr">Diagnostic d'appareils high-tech, test des solutions, suivi des interventions et explications aux clients.</span><span lang="en">Diagnosed high-tech devices, tested fixes, tracked repairs and explained them to customers.</span></dd></div>
+            <div><dt>2023 · 2024</dt><dd><strong><span lang="fr">Restauration et événementiel</span><span lang="en">Catering and events</span></strong><span lang="fr">Barman-serveur (Actua), équipier polyvalent (Quick).</span><span lang="en">Bartender and waiter (Actua), crew member (Quick).</span></dd></div>
+            <div><dt>2022</dt><dd><strong><span lang="fr">Commercial, DMF Intérim</span><span lang="en">Sales representative, DMF Intérim</span></strong><span lang="fr">Animation commerciale et merchandising en magasin.</span><span lang="en">In-store promotion and merchandising.</span></dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3><span lang="fr">Formation</span><span lang="en">Education</span></h3>
+          <dl class="rows">
+            <div><dt>2026 · 2029</dt><dd><strong>Epitech Nancy</strong><span lang="fr">Pré-MSc en cours, puis Master of Science en deux ans.</span><span lang="en">Pre-MSc in progress, then a two-year Master of Science.</span></dd></div>
+            <div><dt>2025</dt><dd><strong>BTS NDRC</strong><span lang="fr">Négociation et relation client, en alternance. École Groupe Alternance.</span><span lang="en">Two-year degree in sales and customer relations, work-study. École Groupe Alternance.</span></dd></div>
+            <div><dt>2021</dt><dd><strong><span lang="fr">Baccalauréat général, spécialité NSI</span><span lang="en">High school diploma, computer science major</span></strong><span>Lycée Louis Vincent, Metz</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>FecaDoCrit</p>
+  <footer id="contact">
+    <div class="wrap">
+      <h2><span lang="fr">Une alternance à pourvoir ? Écrivez-moi.</span><span lang="en">Have a position to fill? Write to me.</span></h2>
+      <p><a class="mail" href="mailto:chams.kdr@gmail.com">chams.kdr@gmail.com</a></p>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/chamsdine-koudri/">LinkedIn</a>
+        <a href="https://github.com/Chamskdrr">GitHub</a>
+        <a lang="fr" href="cv/CV_Chamsdine_Koudri_FR.pdf" download>CV (PDF)</a>
+        <a lang="en" href="cv/CV_Chamsdine_Koudri_EN.pdf" download>Résumé (PDF)</a>
+      </p>
+    </div>
   </footer>
-
 </body>
 </html>
