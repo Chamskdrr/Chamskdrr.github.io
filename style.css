@@ -63,6 +63,11 @@ dt { color: var(--muted); font-size: 0.875rem; }
 .facts div + div, .rows div + div { border-top: 1px solid var(--line); }
 .facts dd { color: var(--ink); }
 
+/* Vidéo */
+video { display: block; width: 100%; height: auto; background: var(--canvas); border: 1px solid var(--line-strong); border-radius: 12px; }
+.credit { margin-top: 12px; color: var(--muted); font-size: 0.875rem; }
+.credit a { color: inherit; }
+
 /* Projets */
 #projects { display: grid; gap: 20px; }
 #projects > h2 { margin-bottom: 12px; }
