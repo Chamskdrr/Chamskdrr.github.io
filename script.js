@@ -1,7 +1,7 @@
 // Change la langue : le CSS affiche les textes qui correspondent à <html lang="...">.
 const titles = {
-  fr: "Chamsdine Koudri · Alternance en informatique",
-  en: "Chamsdine Koudri · Work-study position in IT",
+  fr: "Chamsdine Koudri · Du besoin client à la solution",
+  en: "Chamsdine Koudri · From customer need to solution",
 };
 const buttons = document.querySelectorAll("[data-lang]");
 const images = document.querySelectorAll("img[data-alt-en]");
