@@ -4,6 +4,7 @@ const titles = {
   en: "Chamsdine Koudri · From customer need to solution",
 };
 const buttons = document.querySelectorAll("[data-lang]");
+const videos = document.querySelectorAll("video");
 const images = document.querySelectorAll("img[data-alt-en]");
 
 images.forEach((img) => (img.dataset.altFr = img.alt));
@@ -11,6 +12,7 @@ images.forEach((img) => (img.dataset.altFr = img.alt));
 function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.title = titles[lang];
+  videos.forEach((video) => video.pause()); // la vidéo cachée ne doit pas continuer à jouer
   buttons.forEach((button) => button.setAttribute("aria-pressed", button.dataset.lang === lang));
   images.forEach((img) => (img.alt = lang === "en" ? img.dataset.altEn : img.dataset.altFr));
 }
